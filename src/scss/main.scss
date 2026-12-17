@@ -16,7 +16,7 @@
   border: $border;
   border-radius: var(--button-border-radius);
   padding: $padding;
-  font-family: var(--font-main-semiblod);
+  font-family: var(--font-main-semibold);
   font-size: var(--button-font-size);
   color: $color;
   background-color: $bg;
@@ -32,16 +32,15 @@
 @import "./components/hero";
 
 .logo {
-  p {
-    font-family: var(--font-accent-bold);
-    font-size: var(--logo-font-size);
+  color: var(--black-color);
+  font-family: var(--font-accent-bold);
+  font-size: var(--logo-font-size);
 
-    span {
-      color: var(--white-color);
-      background-color: var(--accent-color-blue);
-      padding: 6px 9px 4px 9px;
-      margin-left: 3px;
-      border-radius: 9px 9px 9px 3px;
-    }
+  span {
+    color: var(--white-color);
+    background-color: var(--accent-color-blue);
+    padding: 6px 9px 4px 9px;
+    margin-left: 3px;
+    border-radius: 9px 9px 9px 3px;
   }
 }
