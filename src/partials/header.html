@@ -1,3 +1,17 @@
 <header class="header">
-  <div class="container"></div>
+    @include('logo.html')
+    <nav class="header__nav" data-menu>
+        <ul class="header__list">
+            <li><a href="#advantages-section" class="header__link" data-menu-item>Преимущества</a></li>
+            <li><a href="#tariffs-section" class="header__link" data-menu-item>Тарифы</a></li>
+            <li><a href="#faq-section" class="header__link" data-menu-item>Вопросы</a></li>
+        </ul>
+    </nav>
+    <a href="#" class="button header__download-button">Скачать</a>
+    <button class="btn-reset burger"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            data-burger>
+        <span class="burger__line"></span>
+    </button>
 </header>

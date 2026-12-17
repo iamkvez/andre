@@ -2,11 +2,28 @@
 // colors
 :root {
   // base
-  --font-family: "Open Sans", sans-serif;
+  --font-family: "OnestRegular", sans-serif;
   --content-width: 1170px;
   --container-offset: 15px;
   --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
 
   // colors
-  --light-color: #fff;
+  --white-color: #FFFFFF;
+  --light-color: #F2F4F7;
+  --black-color: #15181C;
+  --accent-color-green: #C8F547;
+  --accent-color-blue: #1659EB;
+  --stroke-color: #DCE1E7;
+  --light-blue-color: #C5DAFF;
+  --dark-blue-color: #7B838E;
+
+  --font-main-regular: "OnestRegular", sans-serif;
+  --font-main-semiblod: "OnestMedium", sans-serif;
+  --font-main-bold: "OnestBold", sans-serif;
+  --font-accent-bold: "UnboundedBold", sans-serif;
+  --font-accent-semibold: "UnboundedMedium", sans-serif;
+
+  --logo-font-size: 22px;
+  --header-li-font-size: 15px;
+  --button-font-size: 14px;
 }
