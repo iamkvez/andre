@@ -1,8 +1,11 @@
 .header {
-    @include flex-all-sb;
-    background-color: var(--white-color);
-    padding: 26.5px 0;
     border-bottom: 1px solid var(--stroke-color);
+
+    &__container {
+        @include flex-all-sb;
+        background-color: var(--white-color);
+        padding: 26.5px 0;
+    }
 
     &__list {
         @include flex-h-center;

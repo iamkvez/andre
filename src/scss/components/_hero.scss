@@ -1,12 +1,14 @@
 .hero {
-    @include flex-all-sb;
-    padding-bottom: 12vh;
-    min-height: 90vh;
+    &__container {
+        @include flex-all-sb;
+        padding-bottom: 12vh;
+        min-height: 90vh;
+    }
 
     &__title {
-            font-family: var(--font-accent-bold);
-            font-size: var(--hero-title-text-size);
-            margin: 0;
+        font-family: var(--font-accent-bold);
+        font-size: var(--hero-title-text-size);
+        margin: 0;
     }
     &__description {    
         font-family: var(--font-main-bold);
