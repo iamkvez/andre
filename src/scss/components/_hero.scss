@@ -2,17 +2,17 @@
     &__container {
         @include flex-all-sb;
         padding-bottom: 12vh;
-        min-height: 90vh;
+        min-height: 85vh;
     }
 
     &__title {
         font-family: var(--font-accent-bold);
-        font-size: var(--hero-title-text-size);
+        font-size: var(--hero-title-font-size);
         margin: 0;
     }
     &__description {    
         font-family: var(--font-main-bold);
-        font-size: var(--hero-description-text-size);
+        font-size: var(--hero-description-font-size);
         span {
             margin-left: 10px;
             background-color: var(--accent-color-green);
