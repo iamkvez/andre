@@ -4,6 +4,29 @@
 @import "fonts";
 @import "settings";
 
+@mixin button(
+  $padding: 11px 22px,
+  $bg: var(--white-color),
+  $color: var(--black-color),
+  $border: 1px solid var(--stroke-color)
+) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: $border;
+  border-radius: var(--button-border-radius);
+  padding: $padding;
+  font-family: var(--font-main-semiblod);
+  font-size: var(--button-font-size);
+  color: $color;
+  background-color: $bg;
+  transition: box-shadow 0.2s ease;
+
+  @include hover {
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.252);
+  }
+}
+
 // подключения компонентов страницы
 @import "./components/header";
 
@@ -20,8 +43,4 @@
       border-radius: 9px 9px 9px 3px;
     }
   }
-}
-
-.header {
-  background-color: var(--white-color);
 }
