@@ -1,0 +1,45 @@
+.hero-section {
+    @include flex-all-sb;
+    padding: 0px 10vw;
+    padding-bottom: 12vh;
+    height: 90vh;
+
+    .hero__content {
+        .hero__title {
+            font-family: var(--font-accent-bold);
+            font-size: var(--hero-title-text-size);
+            margin: 0;
+        }
+        .hero__description {    
+            font-family: var(--font-main-bold);
+            font-size: var(--hero-description-text-size);
+            span {
+                margin-left: 10px;
+                background-color: var(--accent-color-green);
+                padding: 6px 12px 4px 12px;
+                border-radius: 8px;
+            }
+        }
+        .hero__buttons{
+            .hero__download-button {
+                @include button(
+                    $padding: 16px 30px,
+                    $bg: var(--accent-color-blue),
+                    $color: var(--white-color),
+                    $border: none
+                );
+            }
+            .hero__tariffs-button {
+                @include button(
+                    $padding: 16px 30px
+                );
+            }
+            @include flex;
+            gap: 14px;
+        }
+    }
+
+    .hero__image {
+        width: 30vw;
+    }
+}

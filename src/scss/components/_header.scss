@@ -2,7 +2,7 @@
 .header {
   @include flex-all-sb;
   background-color: var(--white-color);
-  padding: 8px 120px;
+  padding: 8px 10vw;
   border-bottom: 1px solid var(--stroke-color);
 
   .header__nav {
