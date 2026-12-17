@@ -1,34 +1,33 @@
-// ваш код
 .header {
-@include flex-all-sb;
-background-color: var(--white-color);
-padding: 26.5px 0;
-border-bottom: 1px solid var(--stroke-color);
+    @include flex-all-sb;
+    background-color: var(--white-color);
+    padding: 26.5px 0;
+    border-bottom: 1px solid var(--stroke-color);
 
-&__list {
-    @include flex-h-center;
-    list-style: none;
-    gap: 36px;
-}
-
-&__link {
-    color: var(--black-color);
-    font-size: var(--header-li-font-size);
-    font-family: var(--font-main-regular); 
-}
-
-&__download-button {
-    @include button(
-        $padding: 11px 22px,
-        $bg: var(--black-color),
-        $color: var(--white-color),
-        $border: none
-    );
-}
-
-@media (min-width: 768px) {
-    .burger {
-    display: none;
+    &__list {
+        @include flex-h-center;
+        list-style: none;
+        gap: 36px;
     }
-}
+
+    &__link {
+        color: var(--black-color);
+        font-size: var(--header-li-font-size);
+        font-family: var(--font-main-regular); 
+    }
+
+    &__download-button {
+        @include button(
+            $padding: 11px 22px,
+            $bg: var(--black-color),
+            $color: var(--white-color),
+            $border: none
+        );
+    }
+
+    @media (min-width: 768px) {
+        .burger {
+        display: none;
+        }
+    }
 }
