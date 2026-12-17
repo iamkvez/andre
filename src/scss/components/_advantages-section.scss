@@ -1,0 +1,124 @@
+.advantages {
+    @include section(var(--light-color));
+
+    &__content {
+        @include flex-column;
+        gap: 24px;
+    }
+
+    &__card {
+        border-radius: 24px;
+        padding: 40px;
+        @include flex-column;
+        gap: 28px;
+
+        &--white {
+            background-color: var(--white-color);
+            border: 1px solid var(--stroke-color);
+            p {
+                color: var(--grey-color)
+            }
+        }
+        &--green {
+            background-color: var(--accent-color-green);
+            p {
+                color: var(--grey-color)
+            }
+        }
+        &--black {
+            background-color: var(--black-color);
+            color: var(--white-color);
+            p {
+                color: var(--light-grey-color)
+            }
+        }
+        &--row {
+            @include flex-all-sb;
+            flex-direction: row;
+        }
+
+        &-content {
+            @include flex-column;
+            gap: 14px;
+
+            h3 {
+                font-family: var(--font-accent-semibold);
+                font-size: var(--card-title-font-size);
+                margin: 0;
+            }
+            p {
+                font-size: var(--card-text-font-size);
+                max-width: 700px;
+                margin: 0;
+            }
+        }
+    }
+
+    &__cards-row {
+        @include flex;
+        gap: 24px;
+    }
+}
+
+.face-verification-demo {
+    background-color: var(--black-color);
+    border-radius: 18px;
+    width: 300px;
+    height: 300px;
+    @include flex-all-center-column;
+    gap: 10px;
+
+    h3 {
+        color: var(--accent-color-green);
+        font-family: var(--font-main-semibold);
+        font-weight: normal;
+        margin: 0;
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 10px;
+        max-width: 190px;
+        text-align: center;
+        margin: 0;
+    }
+}
+
+.public-chats-tags {
+    @include flex-column;
+    gap: 8px;
+
+    p {
+        background-color: var(--white-color);
+        padding: 11px 16px;
+        border-radius: 12px;
+        font-family: var(--font-main-semibold);
+        color: var(--black-color);
+        margin: 0;
+    }
+}
+
+.mitm-scheme {
+    @include flex-v-center;
+    gap: 12px;
+
+    &__arrow {
+        display: inline-block;
+        font-family: var(--font-main-bold);
+        font-weight: 700;
+        font-size: 18px;
+        color: var(--dark-blue-color);
+    }
+
+    &__block {
+        font-size: 18px;
+        color: var(--white-color);
+        padding: 12px 20px;
+        background-color: var(--very-dark-blue-color);
+        border-radius: 12px;
+
+        &--blue {
+            background-color: var(--accent-color-blue);
+        }
+    }
+}

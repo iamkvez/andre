@@ -2,6 +2,11 @@
   display: flex;
 }
 
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
 @mixin flex-v-center {
   display: flex;
   align-items: center;
@@ -18,8 +23,22 @@
   justify-content: center;
 }
 
+@mixin flex-all-center-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
 @mixin flex-all-sb {
   display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-all-sb-column {
+  display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: space-between;
 }

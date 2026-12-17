@@ -3,7 +3,7 @@
 :root {
   // base
   --font-family: "OnestRegular", sans-serif;
-  --content-width: 1440px;
+  --content-width: 1300px;
   --container-offset: 15px;
   --container-width: calc(var(--content-width) + (var(--container-offset) * 2));
 
@@ -11,11 +11,15 @@
   --white-color: #FFFFFF;
   --light-color: #F2F4F7;
   --black-color: #15181C;
+  --dark-color: #1C2115;
+  --grey-color: #4B525A;
+  --light-grey-color: #A6B0BC;
   --accent-color-green: #C8F547;
   --accent-color-blue: #1659EB;
   --stroke-color: #DCE1E7;
   --light-blue-color: #C5DAFF;
   --dark-blue-color: #7B838E;
+  --very-dark-blue-color: #232830;
 
   --font-main-regular: "OnestRegular", sans-serif;
   --font-main-semibold: "OnestMedium", sans-serif;
@@ -26,8 +30,11 @@
   --logo-font-size: 22px;
   --header-li-font-size: 15px;
   --button-font-size: 16px;
-  --hero-title-text-size: 52px;
-  --hero-description-text-size: 23px;
+  --hero-title-font-size: 52px;
+  --hero-description-font-size: 23px;
+  --section-title-font-size: 36px;
+  --card-title-font-size: 26px;
+  --card-text-font-size: 17px;
 
   --button-border-radius: 12px;
 }
