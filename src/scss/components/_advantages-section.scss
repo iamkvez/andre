@@ -12,26 +12,8 @@
         @include flex-column;
         gap: 28px;
 
-        &--white {
-            background-color: var(--white-color);
-            border: 1px solid var(--stroke-color);
-            p {
-                color: var(--grey-color)
-            }
-        }
-        &--green {
-            background-color: var(--accent-color-green);
-            p {
-                color: var(--grey-color)
-            }
-        }
-        &--black {
-            background-color: var(--black-color);
-            color: var(--white-color);
-            p {
-                color: var(--light-grey-color)
-            }
-        }
+       @include palette;
+
         &--row {
             @include flex-all-sb;
             flex-direction: row;
@@ -81,6 +63,7 @@
         max-width: 190px;
         text-align: center;
         margin: 0;
+        color: var(--dark-blue-color);
     }
 }
 
@@ -117,8 +100,6 @@
         background-color: var(--very-dark-blue-color);
         border-radius: 12px;
 
-        &--blue {
-            background-color: var(--accent-color-blue);
-        }
+        @include palette;
     }
 }

@@ -1,0 +1,39 @@
+@mixin palette {
+    &--white {
+        background-color: var(--white-color);
+        border: 1px solid var(--stroke-color);
+        color: var(--black-color);
+        .light-text {
+            color: var(--grey-color);
+        }
+    }
+    &--green {
+        background-color: var(--accent-color-green);
+        color: var(--black-color);
+        .light-text {
+            color: var(--grey-color);
+        }
+    }
+    &--black {
+        background-color: var(--black-color);
+        color: var(--white-color);
+        .light-text {
+            color: var(--light-grey-color);
+        }
+    }
+    &--blue {
+        background-color: var(--accent-color-blue);
+        color: var(--white-color);
+        .light-text {
+            color: var(--light-grey-color);
+        }
+    }
+    &--gray {
+        background-color: var(--light-color);
+        border: 1px solid var(--stroke-color);
+        color: var(--black-color);
+        .light-text {
+            color: var(--grey-color);
+        }
+    }
+}
