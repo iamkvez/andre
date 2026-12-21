@@ -1,0 +1,15 @@
+@mixin section($background-color) {
+    background-color: $background-color;
+
+    &__container {
+        @include flex-column;
+        padding-top: 88px;
+        padding-bottom: 88px;
+        gap: 36px;
+    }
+    &__title {
+        font-family: var(--font-accent-bold);
+        font-size: var(--section-title-font-size);
+        margin: 0;
+    }
+}

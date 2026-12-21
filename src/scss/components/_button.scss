@@ -1,0 +1,30 @@
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--button-border-radius);
+    padding: 11px 22px;
+    font-family: var(--font-main-semibold);
+    font-size: var(--button-font-size);
+    transition: filter 0.2s ease;
+    @include palette;
+
+    &--white:hover {
+        filter: brightness(0.95);
+    }
+    &--green:hover {
+        filter: brightness(0.9);
+    }
+    &--black:hover {
+        filter: brightness(1.5);
+    }
+    &--blue:hover {
+        filter: brightness(1.2);
+    }
+    &--grey:hover {
+        filter: brightness(0.95);
+    }
+    &--white-no-border:hover {
+        filter: brightness(0.9);
+    }
+}

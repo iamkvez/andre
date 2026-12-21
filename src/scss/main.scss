@@ -4,37 +4,6 @@
 @import "fonts";
 @import "settings";
 
-.button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: var(--button-border-radius);
-    padding: 11px 22px;
-    font-family: var(--font-main-semibold);
-    font-size: var(--button-font-size);
-    transition: box-shadow 0.2s ease;
-    @include palette;
-
-    @include hover {
-        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.252);
-    }
-}
-
-@mixin section($background-color) {
-    background-color: $background-color;
-
-    &__container {
-        @include flex-column;
-        padding: 88px 0;
-        gap: 36px;
-    }
-    &__title {
-        font-family: var(--font-accent-bold);
-        font-size: var(--section-title-font-size);
-        margin: 0;
-    }
-}
-
 // подключения компонентов страницы
 @import "./components/header";
 @import "./components/hero";
@@ -42,17 +11,5 @@
 @import "./components/tariffs";
 @import "./components/faq";
 @import "./components/footer";
-
-.logo {
-    color: var(--black-color);
-    font-family: var(--font-accent-bold);
-    font-size: var(--logo-font-size);
-
-    span {
-        color: var(--white-color);
-        background-color: var(--accent-color-blue);
-        padding: 6px 9px 4px 9px;
-        margin-left: 3px;
-        border-radius: 9px 9px 9px 3px;
-    }
-}
+@import "./components/button";
+@import "./components/logo";
