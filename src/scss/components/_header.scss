@@ -20,12 +20,7 @@
     }
 
     &__download-button {
-        @include button(
-            $padding: 11px 22px,
-            $bg: var(--black-color),
-            $color: var(--white-color),
-            $border: none
-        );
+        padding: 11px 22px;
     }
 
     @media (min-width: 768px) {

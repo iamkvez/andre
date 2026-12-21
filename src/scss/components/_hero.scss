@@ -25,18 +25,10 @@
         gap: 14px;
     }
     &__download-button {
-        @include button(
-            $padding: 16px 30px,
-            $bg: var(--accent-color-blue),
-            $color: var(--white-color),
-            $border: none
-        );
+        padding: 16px 30px;
     }
     &__tariffs-button {
-        @include button(
-            $padding: 16px 30px,
-            $bg: var(--light-color)
-        );
+        padding: 16px 30px;
     }
     &__image {
         max-width: 500px;
