@@ -16,12 +16,15 @@
         h3 {
             font-family: var(--font-accent-semibold);
             margin: 0;
+            font-weight: 700;
         }
         
         p {
             margin: 0;
             max-width: 728px;
-            color: var(--gray-color);
+            color: var(--grey-color);
+            font-weight: 400;
+            line-height: var(--p-line-height);
         }
     }
 }
