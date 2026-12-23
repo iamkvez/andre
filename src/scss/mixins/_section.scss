@@ -6,6 +6,12 @@
         padding-top: 88px;
         padding-bottom: 88px;
         gap: 36px;
+
+        @include small-tablet {
+            gap: 16px;
+            padding-top: 48px;
+            padding-bottom: 48px;
+        }
     }
     &__title {
         font-family: var(--font-accent-bold);

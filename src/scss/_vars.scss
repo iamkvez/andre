@@ -45,4 +45,18 @@
   --p-line-height: 23px;
 
   --button-border-radius: 12px;
+
+  @media (max-width: 768px) {
+    --hero-title-font-size: 30px;
+    --hero-description-font-size: 18px;
+    --section-title-font-size: 26px;
+    --card-title-font-size: 20px;
+    --card-text-font-size: 13px;
+  }
+
+  --header-height: 85px;
+
+  @media (max-width: 768px) {
+    --header-height: 73px;
+  }
 }

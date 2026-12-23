@@ -1,16 +1,29 @@
 .header {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--white-color);
     border-bottom: 1px solid var(--stroke-color);
 
     &__container {
         @include flex-all-sb;
-        background-color: var(--white-color);
-        padding: 26.5px 0;
+        padding: 22px 0;
+
+        @include small-tablet {
+            padding: 16px 22px;
+        }
     }
 
     &__list {
         @include flex-h-center;
         list-style: none;
         gap: 36px;
+
+        @include small-tablet {
+            display: none;
+        }
     }
 
     &__link {
@@ -21,11 +34,99 @@
 
     &__download-button {
         padding: 11px 22px;
+
+        @include small-tablet {
+            display: none !important;
+        }
     }
 
-    @media (min-width: 768px) {
-        .burger {
-        display: none;
+    .burger {
+        @include palette;
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        @include flex-all-center;
+        transition: background-color 0.3s ease-in-out;
+
+        svg {
+            fill: var(--black-color);
         }
+
+        &__icon-close {
+            display: none;
+        }
+
+        &--active {
+            background-color: var(--black-color);
+            svg {
+                fill: var(--white-color);
+            }
+            .burger__icon-open {
+                display: none;
+            }
+            .burger__icon-close {
+                display: block;
+                stroke: var(--white-color);
+            }            
+        }
+        
+        &__menu {
+            flex-direction: column;
+            justify-content: space-between;
+            padding: 12px 20px 28px 20px;
+            position: fixed;
+            top: var(--header-height);
+            left: 0;
+            right: 0;
+            bottom: 0;
+            overflow-y: auto;
+            background-color: var(--white-color);
+
+            ul {
+                margin: 0;
+                list-style: none;
+                padding: 0;
+                li {
+                    border-bottom: 1px solid var(--stroke-color);
+                    a {
+                        padding: 22px 0;
+                        display: flex;
+                        justify-content: space-between;
+                        color: var(--black-color);
+                        font-family: var(--font-accent-semibold);
+                        font-size: var(--card-title-font-size);
+                        span {
+                            margin: 0;
+                            font-family: var(--font-main-bold);
+                            font-size: var(--hero-description-font-size);
+                            color: var(--dark-blue-color);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (min-width: 769px) {
+    .burger {
+        display: none !important;
+    }
+}
+
+.burger {
+    &__menu {
+        display: none;
+    }
+}
+
+.menu--active {
+    display: flex;
+}
+
+main {
+    margin-top: 90px;
+    @include small-tablet {
+        margin-top: 70px;
     }
 }

@@ -4,6 +4,10 @@
     &__content {
         @include flex;
         gap: 24px;
+
+        @include small-tablet {
+            flex-direction: column;
+        }
     }
 
     &__card {
@@ -13,6 +17,7 @@
         border-radius: 24px;
         width: 100%;
         min-height: 436px;
+        justify-content: space-between;
 
         &-name {
             font-family: var(--font-accent-bold);
@@ -52,7 +57,6 @@
         }
 
         &-advantages {
-            height: 100%;
             padding: 0;
             @include flex-column;
             gap: 14px;

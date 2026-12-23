@@ -1,19 +1,27 @@
 <header class="header">
     <div class="container header__container">
         @include('logo.html')
-        <nav class="header__nav" data-menu>
+        <nav class="header__nav">
             <ul class="header__list list-reset">
-                <li><a href="#advantages-section" class="header__link" data-menu-item>Преимущества</a></li>
-                <li><a href="#tariffs-section" class="header__link" data-menu-item>Тарифы</a></li>
-                <li><a href="#faq-section" class="header__link" data-menu-item>Вопросы</a></li>
+                <li><a href="#advantages-section" class="header__link">Преимущества</a></li>
+                <li><a href="#tariffs-section" class="header__link">Тарифы</a></li>
+                <li><a href="#faq-section" class="header__link">Вопросы</a></li>
             </ul>
         </nav>
         <a href="#" class="header__download-button button button--black">Скачать</a>
-        <button class="btn-reset burger"
+        <button class="btn-reset burger burger--grey"
                 aria-label="Открыть меню"
                 aria-expanded="false"
                 data-burger>
-            <span class="burger__line"></span>
+            <svg class="burger__icon-open" width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 1C0 0.447715 0.447715 0 1 0H17C17.5523 0 18 0.447715 18 1C18 1.55228 17.5523 2 17 2H1C0.447716 2 0 1.55228 0 1Z"/>
+                <path d="M0 7C0 6.44772 0.447715 6 1 6H17C17.5523 6 18 6.44772 18 7C18 7.55228 17.5523 8 17 8H1C0.447716 8 0 7.55228 0 7Z"/>
+                <path d="M0 13C0 12.4477 0.447715 12 1 12H17C17.5523 12 18 12.4477 18 13C18 13.5523 17.5523 14 17 14H1C0.447716 14 0 13.5523 0 13Z"/>
+            </svg>
+            <svg class="burger__icon-close" width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M1 1L11 11M11 1L1 11" stroke-width="2" stroke-linecap="round"/>
+            </svg>
         </button>
     </div>
+    @include('burger-menu.html')
 </header>
