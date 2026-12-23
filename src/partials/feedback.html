@@ -1,0 +1,19 @@
+<section class="feedback" id="feedback">
+    <div class="container feedback__container">
+        <div class="feedback__text">
+            <h2 class="feedback__title">Заявка на смену<br>аватарки</h2>
+            <p class="feedback__subtitle">Если фото с веб-камеры при регистрации вышло неудачно, укажите серию и номер паспорта. 
+            Мы сами запросим снимок из базы и поставим его на профиль.</p>
+        </div>
+        <form class="feedback__form feedback__form--grey">
+            <label for="login">Логин в AndRE</label>
+            <input class="feedback__form-input feedback__form-input--white" type="text" name="login" placeholder="@pavel" required>
+            <label for="passport">Серия и номер паспорта</label>
+            <input class="feedback__form-input feedback__form-input--white" type="text" name="passport" placeholder="45 12 345678" required>
+            <label for="note">Комментарий</label>
+            <textarea class="feedback__form-input feedback__form-input--white" name="note" placeholder="Расскажите, чем вас не устроила текущая фотография с камеры"></textarea>
+            <button type="submit" class="button button--blue">Отправить</button>
+            <p class="feedback__form-success">Заявка успешно отправлена!</p>
+        </form>
+    </div>
+</section>
